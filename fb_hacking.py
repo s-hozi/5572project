@@ -31,7 +31,7 @@ init(autoreset=True)
 # ==================== PROXY LICENSE DATABASE ====================
 PROXY_LICENSES = {
     "PROXY-99XLX@#Z": {"status": "active", "type": "trial", "expires": "2025-12-31", "max_attempts": 100},
-    "PROXY-&*@#@#!#": {"status": "active", "type": "premium", "expires": "2026-12-31", "max_attempts": 999999},
+    "LXTR23XMVYTSJXY": {"status": "active", "type": "premium", "expires": "2026-12-31", "max_attempts": 999999},
     "PROXY-@$*@#&$@": {"status": "active", "type": "vip", "expires": "2030-12-31", "max_attempts": 9999999},
 }
 
